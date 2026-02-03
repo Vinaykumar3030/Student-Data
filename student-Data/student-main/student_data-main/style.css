@@ -1,0 +1,25 @@
+
+    *{
+        background-color: #a81a1a;
+        color: #000;
+    }
+    h2{
+        background-color: rgb(209, 123, 37);
+        color: rgb(6, 3, 3);
+        font-size: 60px;
+        font-weight:600;
+        font-family: cursive;
+        text-align:center;
+    }
+    body { margin: 20px; text-align: center;}
+    table { border-collapse: collapse; width: 60%; margin-top: 10px; }
+    th, td { border: 3px solid #080808; padding: 8px; text-align: center; }
+    input { padding: 6px; width: 250px; }
+    button { padding: 5px 10px; }
+    .table-container {
+    height: 240px;        /* approx height of 6 rows */
+    overflow-y: auto;     /* vertical scroll */
+    margin-top: 10px;
+    border: 1px solid #333;
+  }
+  
